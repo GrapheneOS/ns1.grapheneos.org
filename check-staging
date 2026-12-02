@@ -102,6 +102,9 @@ extras=(
     broadcom.psds.grapheneos.org
     _443._tcp.broadcom.psds.grapheneos.org
 
+    mediatek.psds.grapheneos.org
+    _443._tcp.mediatek.psds.grapheneos.org
+
     samsung.psds.grapheneos.org
     _443._tcp.samsung.psds.grapheneos.org
 

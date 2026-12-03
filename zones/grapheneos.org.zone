@@ -329,7 +329,7 @@ releases IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000
 releases IN TXT "v=spf1 -all"
 releases IN TXT "yandex-verification: 10fdf27f68b946c5"
 
-_443._tcp.releases IN TLSA 3 1 1 9147b7c2f095b7a2c7d58e592735c3e50eecde07be166e178581a1da28a040f1
+_443._tcp.releases IN TLSA 3 1 1 015904cac04e57206b8120cb787e2990af0fb21ce8cf0930a21979cf860f79e0
 
 $ORIGIN apps.grapheneos.org.
 $INCLUDE lua-releases.zone
@@ -345,7 +345,7 @@ apps 86400 IN MX 0 .
 apps IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 apps IN TXT "v=spf1 -all"
 
-_443._tcp.apps IN TLSA 3 1 1 9147b7c2f095b7a2c7d58e592735c3e50eecde07be166e178581a1da28a040f1
+_443._tcp.apps IN TLSA 3 1 1 015904cac04e57206b8120cb787e2990af0fb21ce8cf0930a21979cf860f79e0
 
 $ORIGIN time.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -356,7 +356,7 @@ time 86400 IN MX 0 .
 time IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 time IN TXT "v=spf1 -all"
 
-_443._tcp.time IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.time IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN gstatic.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -367,7 +367,7 @@ gstatic 86400 IN MX 0 .
 gstatic IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 gstatic IN TXT "v=spf1 -all"
 
-_443._tcp.gstatic IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.gstatic IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN remoteprovisioning.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -378,7 +378,7 @@ remoteprovisioning 86400 IN MX 0 .
 remoteprovisioning IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 remoteprovisioning IN TXT "v=spf1 -all"
 
-_443._tcp.remoteprovisioning IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.remoteprovisioning IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN widevineprovisioning.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -389,7 +389,7 @@ widevineprovisioning 86400 IN MX 0 .
 widevineprovisioning IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 widevineprovisioning IN TXT "v=spf1 -all"
 
-_443._tcp.widevineprovisioning IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.widevineprovisioning IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN broadcom.psds.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -400,7 +400,7 @@ broadcom.psds 86400 IN MX 0 .
 broadcom.psds IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 broadcom.psds IN TXT "v=spf1 -all"
 
-_443._tcp.broadcom.psds IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.broadcom.psds IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN mediatek.psds.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -411,7 +411,7 @@ mediatek.psds 86400 IN MX 0 .
 mediatek.psds IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 mediatek.psds IN TXT "v=spf1 -all"
 
-_443._tcp.mediatek.psds IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.mediatek.psds IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN samsung.psds.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -422,7 +422,7 @@ samsung.psds 86400 IN MX 0 .
 samsung.psds IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 samsung.psds IN TXT "v=spf1 -all"
 
-_443._tcp.samsung.psds IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.samsung.psds IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN qualcomm.psds.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -433,7 +433,7 @@ qualcomm.psds 86400 IN MX 0 .
 qualcomm.psds IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 qualcomm.psds IN TXT "v=spf1 -all"
 
-_443._tcp.qualcomm.psds IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.qualcomm.psds IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 $ORIGIN supl.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -444,8 +444,8 @@ supl 86400 IN MX 0 .
 supl IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 supl IN TXT "v=spf1 -all"
 
-_443._tcp.supl IN TLSA 3 1 1 4a4bc6e2248cc728a849e84009d8bfe7437b53b9b070b147ce20623d5b31d995
-_7275._tcp.supl IN TLSA 3 1 1 4a4bc6e2248cc728a849e84009d8bfe7437b53b9b070b147ce20623d5b31d995
+_443._tcp.supl IN TLSA 3 1 1 ccbc5b239d5a47e2d84a514c262c0384415d29b8f10adc423e654f7ca10f2a7a
+_7275._tcp.supl IN TLSA 3 1 1 ccbc5b239d5a47e2d84a514c262c0384415d29b8f10adc423e654f7ca10f2a7a
 _7275._tcp.supl IN TLSA 3 1 1 ab3e51861cfa9ed7e95156cf3a9bfd77b91147e286117c55eafa67e877c940f8
 
 ; Cherry Servers Amsterdam
@@ -470,7 +470,7 @@ nominatim 86400 IN MX 0 .
 nominatim IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 nominatim IN TXT "v=spf1 -all"
 
-_443._tcp.nominatim IN TLSA 3 1 1 4703f3bf903ebf7986bf19b3b2482f3ca9183b5e65e8179cc767e20e95d33089
+_443._tcp.nominatim IN TLSA 3 1 1 6c19be1cd8d85397105c27ac2bb8bdc3c2a7dd0f43db6120fbbf3a86a6ad56c0
 
 $ORIGIN gs-loc.apple.grapheneos.org.
 $INCLUDE lua-network.zone
@@ -481,7 +481,7 @@ gs-loc.apple 86400 IN MX 0 .
 gs-loc.apple IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 gs-loc.apple IN TXT "v=spf1 -all"
 
-_443._tcp.gs-loc.apple IN TLSA 3 1 1 b4c655c27abcb8533ca652b3ac5dec06ca4f3f797605ca8bbdce21ed8fe5df2d
+_443._tcp.gs-loc.apple IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
 mail IN A 206.220.120.4
 mail IN AAAA 2602:f4d9:5:3::1
@@ -496,11 +496,11 @@ mail IN SSHFP 4 2 5b5d561f8d13b4424645e728a418342e5a2a880d1ede75e8f9ff13fba7a958
 mail IN TXT "v=spf1 a:mail.grapheneos.org -all"
 mail IN TXT "yahoo-verification-key=Pz9yPXL8kTHm1IqjtyCIiFRFfRJmeLvEToYj9u84AmE="
 
-_25._tcp.mail IN TLSA 3 1 1 8fb55b31c001115c51f6191366f0541954ae15aafb573e27a9ec42269d5d3837
+_25._tcp.mail IN TLSA 3 1 1 7fa55732abda2e89c0988126455c58353d72a8e4f5e73322ed92329c36c34127
 _25._tcp.mail IN TLSA 3 1 1 51343b5ec7dc110fea405d2b4f23c32c2d3efa9cb08e030c6d864765be231cbe
-_443._tcp.mail IN TLSA 3 1 1 8fb55b31c001115c51f6191366f0541954ae15aafb573e27a9ec42269d5d3837
-_465._tcp.mail IN TLSA 3 1 1 8fb55b31c001115c51f6191366f0541954ae15aafb573e27a9ec42269d5d3837
-_993._tcp.mail IN TLSA 3 1 1 8fb55b31c001115c51f6191366f0541954ae15aafb573e27a9ec42269d5d3837
+_443._tcp.mail IN TLSA 3 1 1 7fa55732abda2e89c0988126455c58353d72a8e4f5e73322ed92329c36c34127
+_465._tcp.mail IN TLSA 3 1 1 7fa55732abda2e89c0988126455c58353d72a8e4f5e73322ed92329c36c34127
+_993._tcp.mail IN TLSA 3 1 1 7fa55732abda2e89c0988126455c58353d72a8e4f5e73322ed92329c36c34127
 
 default._domainkey.mail IN TXT "v=DKIM1; k=rsa; t=s; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAscpBvhA4SSPi2+Mdj8Ds4UB24dpeEST2hhhcm3d95rIqq0q7I7Tn39S/Mnr/ijk4a6W1V7nwMcz41JDIb1dneMJIpNlXrl79HN8wIlyxRith39VxbuohGnb5XN779uMEzJXyCPpYoffAbqSg6syzPf5VxNVRQihC62EebPjwSTlSvvT0+9oJ+Lk9Fyg00IZZt18vZJA8dJmDAuhAFvxSkzX0YzGug/N0fJXISQdMjIoSviBWzIUaLei7oDtgx0U3zhwOX3QnBQq2zxkGo4MTo5VF1dYEe3I9KC4k+Xdht3AOkXmd0AiJdMYjj2e16VOWJm3UCKPSgiY+d2Od0GMYowIDAQAB"
 
@@ -517,7 +517,7 @@ mta-sts.mail 86400 IN MX 0 .
 mta-sts.mail IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 mta-sts.mail IN TXT "v=spf1 -all"
 
-_443._tcp.mta-sts.mail IN TLSA 3 1 1 b8c9e403ed081e57cd43c8a924b8ce6311431640f4daff1e510cbe3b0c20f4cf
+_443._tcp.mta-sts.mail IN TLSA 3 1 1 5035b6be20c8576bd2a59233f50d2dfa75d8e0c81d57f7c11ba5bb9cfec8cdce
 
 discuss IN A 152.53.168.153
 discuss IN AAAA 2a0a:4cc0:2000:aa27::1
@@ -533,7 +533,7 @@ discuss IN TXT "v=spf1 a:mail.grapheneos.org -all"
 discuss IN TXT "yandex-verification: 10fdf27f68b946c5"
 discuss IN TXT "yahoo-verification-key=fgqc5++TDRBYd8vdPtddROOfcCOktAaHPen6LxMGHs8="
 
-_443._tcp.discuss IN TLSA 3 1 1 d78f2102f1286335fdbcfc50bb6b633b7ea5ee2e4d25fc4cd24168808a63ef81
+_443._tcp.discuss IN TLSA 3 1 1 0c1de719e8f366271dd5d26177cbfc1fa29ac9a8725752a4b1ba1f5ebd8d48e4
 
 default._domainkey.discuss IN TXT "v=DKIM1; k=rsa; t=s; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAscpBvhA4SSPi2+Mdj8Ds4UB24dpeEST2hhhcm3d95rIqq0q7I7Tn39S/Mnr/ijk4a6W1V7nwMcz41JDIb1dneMJIpNlXrl79HN8wIlyxRith39VxbuohGnb5XN779uMEzJXyCPpYoffAbqSg6syzPf5VxNVRQihC62EebPjwSTlSvvT0+9oJ+Lk9Fyg00IZZt18vZJA8dJmDAuhAFvxSkzX0YzGug/N0fJXISQdMjIoSviBWzIUaLei7oDtgx0U3zhwOX3QnBQq2zxkGo4MTo5VF1dYEe3I9KC4k+Xdht3AOkXmd0AiJdMYjj2e16VOWJm3UCKPSgiY+d2Od0GMYowIDAQAB"
 
@@ -555,7 +555,7 @@ mta-sts.discuss 86400 IN MX 0 .
 mta-sts.discuss IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 mta-sts.discuss IN TXT "v=spf1 -all"
 
-_443._tcp.mta-sts.discuss IN TLSA 3 1 1 b8c9e403ed081e57cd43c8a924b8ce6311431640f4daff1e510cbe3b0c20f4cf
+_443._tcp.mta-sts.discuss IN TLSA 3 1 1 5035b6be20c8576bd2a59233f50d2dfa75d8e0c81d57f7c11ba5bb9cfec8cdce
 
 matrix IN A 152.53.39.88
 matrix IN AAAA 2a0a:4cc0:2000:dbc::1
@@ -570,7 +570,7 @@ matrix IN SSHFP 4 2 2e9e1cdceadf8afd697e84b970594096113b51c71ed163b37c24c22f8d31
 matrix IN TXT "v=spf1 a:mail.grapheneos.org -all"
 matrix IN TXT "yahoo-verification-key=nJ+mHpCIigh0n5ttMRFUKtScLfliLsSpJxWTbyyszsw="
 
-_443._tcp.matrix IN TLSA 3 1 1 5fdbac0be6ee09e8b118df22392f90cc0421eaa05993900da27b8be543120dd8
+_443._tcp.matrix IN TLSA 3 1 1 6708de400dae836580b106559551465856fec36b87c97339fc77490d260c9769
 
 default._domainkey.matrix IN TXT "v=DKIM1; k=rsa; t=s; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAscpBvhA4SSPi2+Mdj8Ds4UB24dpeEST2hhhcm3d95rIqq0q7I7Tn39S/Mnr/ijk4a6W1V7nwMcz41JDIb1dneMJIpNlXrl79HN8wIlyxRith39VxbuohGnb5XN779uMEzJXyCPpYoffAbqSg6syzPf5VxNVRQihC62EebPjwSTlSvvT0+9oJ+Lk9Fyg00IZZt18vZJA8dJmDAuhAFvxSkzX0YzGug/N0fJXISQdMjIoSviBWzIUaLei7oDtgx0U3zhwOX3QnBQq2zxkGo4MTo5VF1dYEe3I9KC4k+Xdht3AOkXmd0AiJdMYjj2e16VOWJm3UCKPSgiY+d2Od0GMYowIDAQAB"
 
@@ -592,7 +592,7 @@ mta-sts.matrix 86400 IN MX 0 .
 mta-sts.matrix IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 mta-sts.matrix IN TXT "v=spf1 -all"
 
-_443._tcp.mta-sts.matrix IN TLSA 3 1 1 b8c9e403ed081e57cd43c8a924b8ce6311431640f4daff1e510cbe3b0c20f4cf
+_443._tcp.mta-sts.matrix IN TLSA 3 1 1 5035b6be20c8576bd2a59233f50d2dfa75d8e0c81d57f7c11ba5bb9cfec8cdce
 
 element IN A 152.53.39.88
 element IN AAAA 2a0a:4cc0:2000:dbc::1
@@ -606,7 +606,7 @@ element 86400 IN MX 0 .
 element IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 element IN TXT "v=spf1 -all"
 
-_443._tcp.element IN TLSA 3 1 1 5fdbac0be6ee09e8b118df22392f90cc0421eaa05993900da27b8be543120dd8
+_443._tcp.element IN TLSA 3 1 1 6708de400dae836580b106559551465856fec36b87c97339fc77490d260c9769
 
 staging IN CAA 0 issue "letsencrypt.org; validationmethods=http-01; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/1172126677"
 staging IN CAA 0 issue "letsencrypt.org; validationmethods=http-01; accounturi=https://acme-staging-v02.api.letsencrypt.org/acme/acct/108221874"
@@ -619,14 +619,14 @@ $INCLUDE staging.zone
 $ORIGIN grapheneos.org.
 
 staging IN SSHFP 4 2 ba61a88c88b406e2266dab834c99fa4159f11c5b2d840223e2930fed5be4fcef
-_443._tcp.staging IN TLSA 3 1 1 5df9fbeb15ef8a94396b91c08836270c897ae2499c50e27e433ce74dc9111782
+_443._tcp.staging IN TLSA 3 1 1 7a31060d66134f9f94a10cf494687dd6dc1c4730ef7302cce52ce72a7cb825f5
 
 $ORIGIN nominatim.staging.grapheneos.org.
 $INCLUDE staging.zone
 $ORIGIN grapheneos.org.
 
 nominatim.staging IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
-_443._tcp.nominatim.staging IN TLSA 3 1 1 f235d17b4efe4a1f41f5dc2c4a028f197dc29eea88678f0c7c611ea88d5af80a
+_443._tcp.nominatim.staging IN TLSA 3 1 1 fefa8e391ffb2c3a12723806c32a67c930e007543188e070eaa37d4c2366c98e
 
 $INCLUDE ns-staging.zone
 

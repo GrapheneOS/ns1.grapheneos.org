@@ -21,7 +21,7 @@ $INCLUDE base.zone
 @ IN TXT "oa1:xmr recipient_address=85zgRCPkTaoDuBCaUGG3vnfBKnpZL1e42KGUaLqfGVr4hsiJxq4hkHvEpUb3prUwgPVZvX5QtfLbyhD4vs5UoL99MKV9LNP; recipient_name=GrapheneOS Foundation; tx_description=Donation to GrapheneOS Foundation;"
 @ IN TXT "oa1:btc recipient_address=bc1p5uclzxueyfadgnzxg2afl9rpj4xaxcjnn4aqxj22h5674893uddqn95vtm; recipient_name=GrapheneOS Foundation; tx_description=Donation to GrapheneOS Foundation;"
 
-_443._tcp IN TLSA 3 1 1 6bf7ed5d90827ee9af90a2760fe788994a86d1b1eab392880c84c4b269330121
+_443._tcp IN TLSA 3 1 1 b852e406e1c3ba4bad49d8af73f8a52b6b83052d34a2868fb691b03de974f4b3
 
 www IN A 159.195.67.50
 www IN AAAA 2a0a:4cc0:c2:1cf3::1
@@ -30,7 +30,7 @@ www 86400 IN MX 0 .
 www IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
 www IN TXT "v=spf1 -all"
 
-_443._tcp.www IN TLSA 3 1 1 6bf7ed5d90827ee9af90a2760fe788994a86d1b1eab392880c84c4b269330121
+_443._tcp.www IN TLSA 3 1 1 b852e406e1c3ba4bad49d8af73f8a52b6b83052d34a2868fb691b03de974f4b3
 
 staging IN A 198.98.57.157
 staging IN AAAA 2605:6400:10:aa9:1c0f:44d3:da15:c0ec
@@ -44,7 +44,7 @@ staging 86400 IN MX 0 .
 staging IN SSHFP 4 2 ef4b234f6dc92f2feef6e334ab38c50d299eea13bb12739fff17e8175c53573b
 staging IN TXT "v=spf1 -all"
 
-_443._tcp.staging IN TLSA 3 1 1 25e4779bc88d9e764b052c4866e362dae2d59ddd6b67f5b4ce674684e5db9655
+_443._tcp.staging IN TLSA 3 1 1 dcc71f724c288e2d73f6592a2de4166920031f2af88f50fe960cc9d588bc2133
 
 $INCLUDE ns-staging.zone
 

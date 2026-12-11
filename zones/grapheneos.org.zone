@@ -424,6 +424,17 @@ samsung.psds IN TXT "v=spf1 -all"
 
 _443._tcp.samsung.psds IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
 
+$ORIGIN samsung.iono.grapheneos.org.
+$INCLUDE lua-network.zone
+$ORIGIN grapheneos.org.
+
+samsung.iono 86400 IN HTTPS 1 . alpn=h2
+samsung.iono 86400 IN MX 0 .
+samsung.iono IN SSHFP 4 2 0000000000000000000000000000000000000000000000000000000000000000
+samsung.iono IN TXT "v=spf1 -all"
+
+_443._tcp.samsung.iono IN TLSA 3 1 1 7b618769dd916b36bfa41a92dbd030cb92260d6a05e1efabad90eba00330f413
+
 $ORIGIN qualcomm.psds.grapheneos.org.
 $INCLUDE lua-network.zone
 $ORIGIN grapheneos.org.

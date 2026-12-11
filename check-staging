@@ -108,6 +108,9 @@ extras=(
     samsung.psds.grapheneos.org
     _443._tcp.samsung.psds.grapheneos.org
 
+    samsung.iono.grapheneos.org
+    _443._tcp.samsung.iono.grapheneos.org
+
     qualcomm.psds.grapheneos.org
     _443._tcp.qualcomm.psds.grapheneos.org
 

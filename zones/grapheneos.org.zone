@@ -446,7 +446,6 @@ supl IN TXT "v=spf1 -all"
 
 _443._tcp.supl IN TLSA 3 1 1 ccbc5b239d5a47e2d84a514c262c0384415d29b8f10adc423e654f7ca10f2a7a
 _7275._tcp.supl IN TLSA 3 1 1 ccbc5b239d5a47e2d84a514c262c0384415d29b8f10adc423e654f7ca10f2a7a
-_7275._tcp.supl IN TLSA 3 1 1 ab3e51861cfa9ed7e95156cf3a9bfd77b91147e286117c55eafa67e877c940f8
 
 ; Cherry Servers Amsterdam
 ams.nominatim IN A 84.32.64.35
